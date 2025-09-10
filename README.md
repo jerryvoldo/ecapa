@@ -1,0 +1,1 @@
+# This is a README of E CAPA - An application to record CAPA regarding audit or inspection of food facilitites
